@@ -388,3 +388,6 @@ python tools/build_skill.py --layout flat            # 只出 SKILL.md 在包根
 
 ### v1.0.0 (2026-07-28) — 首发
 - 四大阶段闭环 + 多格式报告导出 + 4 套行业 profile
+## English
+
+**CRM sales support & customer management (v5.1), built around Tencent Meeting.** Pre-meeting: multi-platform invites, client warm-ups, material checklists and sales targets. In-meeting: live transcription or offline-visit shorthand feeding a humanized response-prompt card engine (DISC, buying stage, objection handling, compliance red lines). Post-meeting: minutes and follow-ups across the full sales cycle.
