@@ -846,6 +846,8 @@ class TestDeliverableGuard:
             rel = p.relative_to(SKILL_DIR)
             if "__pycache__" in rel.parts:
                 continue  # 运行期缓存由 run_tests.py 兜底清理
+            if rel.as_posix() == "assets/cover.png":
+                continue  # README 功能配图：唯一豁免的文档资产
             if p.suffix.lower() in self.BINARY_EXTS:
                 offenders.append(str(rel))
         assert offenders == [], "发现二进制残留（上传会被拒）: %s" % offenders

@@ -1,5 +1,17 @@
 # CRM 销售支持与客户管理系统
 
+<a id="top"></a>
+
+![封面：腾讯会议 销售 CRM — CRM Sales Support](assets/cover.png)
+
+> **中文** · 客户档案、销售日历、会中应答提示卡、客户材料与成交看板，贯穿销售全流程。
+>
+> **English** · Tencent Meeting-centered CRM for the full sales cycle: client 360°, sales calendar, in-meeting hint cards, proposals and a quota attainment board, powered by 35 MCP tools.
+
+**中文** · [English](#english)
+
+---
+
 > v4.0 起，品牌从「OCR 销售支持」升级为「**CRM 销售支持与客户管理系统**」：以**客户关系管理**为核心，OCR 字幕识别降级为会中信息录入的可选手段之一。
 > 核心能力：**客户档案管理** + **销售日历** + **销售流程自动化**（Phase A→E 全链路沉淀）+ **会中智能辅助**（人性推测提示卡）+ **客户材料一键生成**。
 > v5.0 新增：**MCP stdio 服务** + **AI 洞察引擎** + **SQLite 派生索引** + **原子存储加固**。
@@ -390,4 +402,6 @@ python tools/build_skill.py --layout flat            # 只出 SKILL.md 在包根
 - 四大阶段闭环 + 多格式报告导出 + 4 套行业 profile
 ## English
 
-**CRM sales support & customer management (v5.1), built around Tencent Meeting.** Pre-meeting: multi-platform invites, client warm-ups, material checklists and sales targets. In-meeting: live transcription or offline-visit shorthand feeding a humanized response-prompt card engine (DISC, buying stage, objection handling, compliance red lines). Post-meeting: minutes and follow-ups across the full sales cycle.
+**CRM sales support & customer management (v5.3), built around Tencent Meeting.** Pre-meeting: multi-platform invites, client warm-ups, material checklists and sales targets. In-meeting: live transcription or offline-visit shorthand feeding a humanized response-prompt card engine (DISC, buying stage, objection handling, compliance red lines). Post-meeting: minutes and follow-ups across the full sales cycle. Current v5.3 adds weighted sales forecasting, a data-quality audit, a daily action brief, weekly reviews, backup/restore, deal close/loss registration, a quota attainment board and 35 MCP tools.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

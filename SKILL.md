@@ -4,59 +4,7 @@ display_name: CRM 销售支持
 display_name_en: CRM Sales Support
 description_zh: "CRM 销售支持与客户管理系统：客户档案（基本信息/公司/联系方式/来源渠道/DISC 画像/购买阶段/ABCD 分级/状态流转/完整沟通时间线/下次跟进/预计金额与成交日/成交与流失记录）、销售日历（会前邀约/线上会议/线下拜访/会后跟进/待办五类事件，冲突检测/超期提醒/ICS 导出）、销售流程自动化（Phase A→E 全链路自动沉淀）、会中智能辅助（DISC/异议/红线提示卡，OCR 字幕为可选录入手段）、四维评分与方案书/报价单生成。v5.1 新增加权销售预测、数据质量审计、每日作战简报，AI 洞察 7 类模板。v5.2 新增跟进日历同步、销售周报与数据备份/恢复。v5.3 新增成交/流失登记（close/lose）与业绩目标达成看板（quota_board），MCP 扩展至 35 个工具，并按 WorkBuddy 规范重整包结构（仅 SKILL.md + references/scripts/templates）。"
 description_en: "CRM sales support & customer management: customer profiles (contact info, source channel, DISC, buying stage, A-D grading, status flow, full interaction timeline, next follow-up, deal amount, expected close date, won/lost records), unified sales calendar (pre-invites, online meetings, offline visits, follow-ups, todos with conflict detection, overdue alerts, ICS export), sales process automation (Phase A-E auto-archiving), in-meeting intelligence (DISC/objection/red-line hint cards, OCR captions as one optional input), 4-dimension scoring, proposals and quotes. v5.1 adds weighted sales forecasting, data quality audit, and a daily action brief with 7 AI insight templates. v5.2 adds follow-up-to-calendar sync, a weekly review report, and backup/restore. v5.3 adds deal closing (close/lose) and a quota attainment board, with 35 MCP tools and a spec-compliant package layout (SKILL.md plus references/scripts/templates only)."
-description: >
-  CRM 销售支持与客户管理系统（v5.1）。以**客户关系管理**为核心，覆盖销售全流程：
-  会前（多平台会议通知/客户预热/资料清单/销售目标/邀约排期）、会中（字幕转写或**线下拜访
-  速记** → 人性推测模型生成应答提示卡，含 DISC/购买阶段/异议处理/合规红线；OCR 仅为可选
-  录入手段之一）、会后（客户分级 A/B/C/D → 跟进节奏 → **销售日历** → 持续促单）、考核
-  （四维加权评分 + 团队排名）、**客户材料生成**（方案书/报价单/产品介绍/案例分享/跟进材料包，
-  Word+PDF+Excel+PPT）、**销售日历**（线上会议+线下拜访统一排期，冲突检测/超期提醒/ICS 导出）、
-  **客户跟踪**（轻量客户档案：DISC 画像/购买阶段/沟通时间线/分级流转/去重合并/超期告警，
-  Phase A→E 全链路自动沉淀）。
-
-  v5.1 新增经营决策层：**加权销售预测**（金额×阶段概率，分阶段/分级/成交月，输出管道与加权金额）、
-  **数据质量审计**（缺失字段/超期/静默/重复候选 + 健康分）、**每日作战简报**（合并客户库与
-  销售日历，生成按优先级排序的今日行动清单）；MCP 服务扩展至 **29 个工具**，AI 洞察引擎扩展至
-  **7 类模板**（新增丢单复盘与老客户增购计划），SQLite 派生索引同步支持管道金额统计。
-
-  v5.2 新增数据闭环：**跟进同步**（客户档案 next_followup_date → 销售日历 followup 事件，
-  幂等去重、超期项改到今天补做，`dry_run` 可预演）、**销售周报**（本周概览/触达/会议/
-  成单流失/风险/下周计划/建议动作，输出 Markdown 或 JSON）、**数据备份与恢复**
-  （打包客户库与日历、manifest 记录大小与 SHA256、恢复前自动安全备份、拒绝 zip-slip
-  与哈希不符的包）。
-
-  v5.3 新增**成交闭环**：**成交登记**（`customer_tracker.py close`：状态转 won，
-  落成交金额/成交日，追加成交时间线，金额必填不允许 0 元入账）、**流失登记**
-  （`lose`：原因必填，作为丢单复盘依据）、**业绩目标看板**（`quota_board.py`：
-  月目标 / 已成交 / 缺口 / 日均需求 / 本月加权机会 / 预计达成率 / 建议动作）；
-  周报的成交归属从 updated_at 近似改为真实成交日。MCP 服务扩展至 **35 个工具**；
-  包结构按 WorkBuddy 规范重整为 `SKILL.md + references/ + scripts/ + templates/`
-  （原 `profiles/`、`samples/` 扁平并入 `references/`，`tests/`、`tools/` 不进上传包）。
-
-  v5.0 能力：**MCP stdio 服务**（任何 MCP 客户端可直接调用）、**AI 洞察引擎**（提示词模式与
-  DeepSeek 可选生成，无 key 自动降级、数据不出本机）、**SQLite 派生索引**（从 JSON 单向构建
-  只读分析索引，可随时丢弃重建）。
-
-  支持多个会议平台（腾讯会议 / Zoom / Teams / 飞书 / 企微 / 钉钉 / 通用）与**线下拜访**
-  场景，腾讯会议仅是支持的渠道之一而非核心。内置 4 套行业场景 profile（通用/在线课程/
-  保险理财/B2B SaaS）+ 2 套平台/场景 profile（腾讯会议/线下拜访），双维度可叠加
-  （如 “保险行业 + 腾讯会议”、”课程销售 + 线下拜访”）。行业特定逻辑只放 references/，
-  核心脚本行业中立，default profile 不预设任何行业假设，开箱即用于任意行业。
-
-  纯 Python 标准库脚本零依赖（OCR / 报表库按需安装）。客户档案与日历为本地 JSON
-  文本存储（schema 带版本迁移，迁移前自动备份，落盘原子化），SQLite 仅为派生只读
-  索引（不入 skill 包、可丢弃重建），JSON 仍是唯一事实源，支持快速部署，适配所有行业与
-  所有业务场景（线上会议 / 线下拜访 / 电话 / 微信触达）。
-
-  Triggers include: 客户管理、CRM、客户档案、销售跟进、销售日历、客户跟踪、销售支持、
-  销售考核、会前通知、会中提示、人性推测、客户画像、异议处理、销售话术、会后跟进、促单、
-  跟进日历、销售评分、在线销售、导出报告、销售复盘、考核 PPT、方案书生成、报价单、
-  产品介绍 PPT、案例分享、跟进材料包、多平台会议、腾讯会议、线下拜访、上门拜访、
-  拜访纪要、超期提醒、冲突检测、ICS 导出、OCR 字幕（可选录入）、MCP 服务、AI 洞察、
-  AI 纪要、异议应答话术、周复盘、经营分析、SQL 查询客户数据、销售预测、成交金额、
-  管道金额、数据质量、每日简报、今日待办、丢单复盘、增购计划、销售周报、周报、
-  跟进同步、日历同步、数据备份、数据恢复、客户数据导出、成交登记、签约了、客户成交、
-  流失登记、客户流失、业绩目标、目标达成、达成率、业绩看板、缺口、月目标、业绩统计。
+description: "CRM 销售支持与客户管理系统：客户档案（基本信息/公司/联系方式/来源渠道/DISC 画像/购买阶段/ABCD 分级/状态流转/完整沟通时间线/下次跟进/预计金额与成交日/成交与流失记录）、销售日历（会前邀约/线上会议/线下拜访/会后跟进/待办五类事件，冲突检测/超期提醒/ICS 导出）、销售流程自动化（Phase A→E 全链路自动沉淀）、会中智能辅助（DISC/异议/红线提示卡，OCR 字幕为可选录入手段）、四维评分与方案书/报价单生成。v5.1 新增加权销售预测、数据质量审计、每日作战简报，AI 洞察 7 类模板。v5.2 新增跟进日历同步、销售周报与数据备份/恢复。v5.3 新增成交/流失登记（close/lose）与业绩目标达成看板（quota_board），MCP 扩展至 35 个工具，并按 WorkBuddy 规范重整包结构（仅 SKILL.md + references/scripts/templates）。 Triggers include: 客户管理、CRM、客户档案、销售跟进、销售日历、客户跟踪、销售支持、销售考核、会前通知、会中提示、客户画像、异议处理、销售话术、会后跟进、促单、销售评分、销售复盘、方案书生成、报价单、腾讯会议、线下拜访、拜访纪要、超期提醒、冲突检测、ICS 导出、MCP 服务、AI 洞察、AI 纪要、销售预测、成交登记、流失登记、业绩目标、业绩看板、销售周报、客户数据导出、日历同步、数据备份与恢复。"
 version: 5.3.0
 author: "meng24"
 examples_zh:
