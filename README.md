@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/tencent-meeting-CRM。阅读 SKILL.md 后，用 CRM 销售支持帮我建立客户档案，并生成今天的跟进计划。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/tencent-meeting-CRM.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Skill 名称 crm-sales-support · 35 个 MCP 工具 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 > v4.0 起，品牌从「OCR 销售支持」升级为「**CRM 销售支持与客户管理系统**」：以**客户关系管理**为核心，OCR 字幕识别降级为会中信息录入的可选手段之一。
 > 核心能力：**客户档案管理** + **销售日历** + **销售流程自动化**（Phase A→E 全链路沉淀）+ **会中智能辅助**（人性推测提示卡）+ **客户材料一键生成**。
 > v5.0 新增：**MCP stdio 服务** + **AI 洞察引擎** + **SQLite 派生索引** + **原子存储加固**。
