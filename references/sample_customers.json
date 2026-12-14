@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "customers": [
+    {
+      "id": "cus-demo0001",
+      "name": "王总",
+      "company": "示例科技有限公司",
+      "phone": "",
+      "channel": "微信",
+      "source": "官网留资",
+      "disc": {"main": "D", "secondary": "C", "mixed": false},
+      "stage": "决策",
+      "grade": "A",
+      "status": "active",
+      "next_followup_date": "2026-09-13",
+      "deal_amount": 180000,
+      "expected_close": "2026-09-30",
+      "won_amount": 0,
+      "won_date": "",
+      "lost_reason": "",
+      "lost_date": "",
+      "notes": "关注实施周期与数据安全，决策人本人",
+      "timeline": [
+        {"date": "2026-09-08", "type": "meeting_online",
+         "summary": "腾讯会议首次沟通：智能客户管理系统需求"},
+        {"date": "2026-09-12", "type": "analysis",
+         "summary": "画像分析: DISC D(60%)；阶段 决策；异议: 价格异议"},
+        {"date": "2026-09-12", "type": "followup_plan",
+         "summary": "跟进计划生成: A 级（A 级 · 强意向），计划表: followups/王总-plan.md"}
+      ],
+      "created_at": "2026-09-08T15:00:00",
+      "updated_at": "2026-09-12T18:05:00"
+    },
+    {
+      "id": "cus-demo0002",
+      "name": "李姐",
+      "company": "锦华贸易",
+      "phone": "",
+      "channel": "电话",
+      "source": "老客户转介绍",
+      "disc": {"main": "S", "secondary": "", "mixed": false},
+      "stage": "行动",
+      "grade": "A",
+      "status": "won",
+      "next_followup_date": "",
+      "deal_amount": 96000,
+      "expected_close": "2026-09-15",
+      "won_amount": 96000,
+      "won_date": "2026-09-09",
+      "lost_reason": "",
+      "lost_date": "",
+      "notes": "重视售后保障，需给充分时间，不施压；已现场签约",
+      "timeline": [
+        {"date": "2026-09-05", "type": "visit",
+         "summary": "上门拜访：现场看了演示环境，关注退换政策"},
+        {"date": "2026-09-09", "type": "deal_won",
+         "summary": "成交登记：¥96,000（现场签约，首年）",
+         "details": {"amount": 96000, "note": "现场签约，首年"}}
+      ],
+      "created_at": "2026-09-05T09:00:00",
+      "updated_at": "2026-09-09T18:00:00"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "salesperson": "张三",
+  "meeting_date": "2026-07-20",
+  "product": "智能客户管理系统",
+  "pre": {
+    "notice_lead_hours": 12,
+    "materials_ready": true,
+    "customer_warmup": true
+  },
+  "during": {
+    "on_time": true,
+    "planned_minutes": 45,
+    "actual_minutes": 60,
+    "open_questions": 4,
+    "objections_raised": 3,
+    "objections_resolved": 2,
+    "customer_talk_ratio": 0.55,
+    "camera_ok": true,
+    "hint_card_used": true
+  },
+  "post": {
+    "minutes_sent_hours": 5,
+    "followups_planned": 4,
+    "followups_done": 3,
+    "crm_complete": true
+  },
+  "result": {
+    "outcome": "预约复聊",
+    "order_amount": 0
+  },
+  "redline_violations": 0
+}
