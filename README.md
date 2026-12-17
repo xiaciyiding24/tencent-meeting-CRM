@@ -4,9 +4,9 @@
 
 ![封面：腾讯会议 销售 CRM — CRM Sales Support](assets/cover.png)
 
-> **中文** · 客户档案、销售日历、会中应答提示卡、客户材料与成交看板，贯穿销售全流程。
+> **中文** · CRM 销售支持：客户档案与 DISC 画像、销售日历、会中转写与应答提示卡、会后纪要跟进，覆盖销售全流程
 >
-> **English** · Tencent Meeting-centered CRM for the full sales cycle: client 360°, sales calendar, in-meeting hint cards, proposals and a quota attainment board, powered by 35 MCP tools.
+> **English** · CRM sales support: customer profiles with DISC, sales calendar, live transcription with response-prompt cards, post-meeting minutes and follow-ups
 
 **中文** · [English](#english)
 
