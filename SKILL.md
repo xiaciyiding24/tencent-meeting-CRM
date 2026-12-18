@@ -6,7 +6,7 @@ description_zh: "CRM 销售支持与客户管理系统：客户档案（基本�
 description_en: "CRM sales support & customer management: customer profiles (contact info, source channel, DISC, buying stage, A-D grading, status flow, full interaction timeline, next follow-up, deal amount, expected close date, won/lost records), unified sales calendar (pre-invites, online meetings, offline visits, follow-ups, todos with conflict detection, overdue alerts, ICS export), sales process automation (Phase A-E auto-archiving), in-meeting intelligence (DISC/objection/red-line hint cards, OCR captions as one optional input), 4-dimension scoring, proposals and quotes. v5.1 adds weighted sales forecasting, data quality audit, and a daily action brief with 7 AI insight templates. v5.2 adds follow-up-to-calendar sync, a weekly review report, and backup/restore. v5.3 adds deal closing (close/lose) and a quota attainment board, with 35 MCP tools and a spec-compliant package layout (SKILL.md plus references/scripts/templates only)."
 description: "CRM 销售支持与客户管理系统：客户档案（基本信息/公司/联系方式/来源渠道/DISC 画像/购买阶段/ABCD 分级/状态流转/完整沟通时间线/下次跟进/预计金额与成交日/成交与流失记录）、销售日历（会前邀约/线上会议/线下拜访/会后跟进/待办五类事件，冲突检测/超期提醒/ICS 导出）、销售流程自动化（Phase A→E 全链路自动沉淀）、会中智能辅助（DISC/异议/红线提示卡，OCR 字幕为可选录入手段）、四维评分与方案书/报价单生成。v5.1 新增加权销售预测、数据质量审计、每日作战简报，AI 洞察 7 类模板。v5.2 新增跟进日历同步、销售周报与数据备份/恢复。v5.3 新增成交/流失登记（close/lose）与业绩目标达成看板（quota_board），MCP 扩展至 35 个工具，并按 WorkBuddy 规范重整包结构（仅 SKILL.md + references/scripts/templates）。 Triggers include: 客户管理、CRM、客户档案、销售跟进、销售日历、客户跟踪、销售支持、销售考核、会前通知、会中提示、客户画像、异议处理、销售话术、会后跟进、促单、销售评分、销售复盘、方案书生成、报价单、腾讯会议、线下拜访、拜访纪要、超期提醒、冲突检测、ICS 导出、MCP 服务、AI 洞察、AI 纪要、销售预测、成交登记、流失登记、业绩目标、业绩看板、销售周报、客户数据导出、日历同步、数据备份与恢复。"
 version: 5.3.0
-author: "meng24"
+author: "Skill of Me"
 examples_zh:
   - "下周三上门拜访李姐，帮我发拜访通知并排进销售日历"
   - "王总今天签约了 18 万，帮我登记成交，再看这个月目标达成到哪了"
@@ -64,6 +64,8 @@ tags:
   - 业绩看板
   - 目标达成
   - 达成率
+license: MIT
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep
 ---
 
 # CRM 销售支持与客户管理系统
